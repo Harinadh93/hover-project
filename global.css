@@ -1,0 +1,58 @@
+.nav-items li {
+    list-style: none;
+}
+
+.nav-items li a {
+    text-decoration: none;
+}
+
+.nav-items li a:hover {
+    color: rgb(26, 171, 238);
+}
+
+.nav-items {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px;
+}
+
+.logo img {
+    height: 50px;
+}
+
+body {
+    background-image: url("./assests/images/hd-a5u9zq0a0ymy2dug.jpg");
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* body:hover {
+    background-image: url("./assests/images/lively-multicolored-paint-splash-creating-dynamic-abstract-background-hd-wallpaper-design-lively-multicolored-paint-362994731.webp");
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+} */
+
+h1 {
+    color: rgb(150, 228, 6);
+    font-size: 45px;
+    text-align: center;
+    margin: 100px 100px;
+}
+
+h1:hover {
+    color: rgb(192, 14, 177);
+}
